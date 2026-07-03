@@ -1,0 +1,7 @@
+# Ambiente virtual local do Python.
+.venv/
+# Arquivos temporários e cache do Python.
+__pycache__/
+*.py[cod]
+# PDF padrão gerado pelo programa.
+site_completo.pdf

@@ -1,0 +1,6 @@
+# Automatiza o Chromium e permite imprimir páginas web em PDF.
+playwright>=1.52,<2
+# Lê, une e adiciona marcadores aos arquivos PDF.
+pypdf>=5.5,<7
+# Cria as páginas visíveis do índice.
+reportlab>=4.4,<5
